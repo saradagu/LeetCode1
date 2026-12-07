@@ -1,0 +1,124 @@
+*{
+    
+    margin: 0px;
+    padding: 0px;
+
+}
+.left{
+    width: 48vw;
+    height: 100vh;
+   /* border:1px solid blue;*/
+    float:left;
+    box-sizing:border-box;
+    border-right:1px solid rgba(5,5,5,0.2);
+}
+.right{
+    width: 48vw;
+    height: 100vh;
+   /* border:1px solid red;*/
+    float:right;
+    box-sizing:dorder-box;
+}
+.left .images #img1{
+    width:15vw;
+    height:50vh;
+    position:fixed;
+    top:20vh;
+    left:30vw;
+    border-radius:10px;
+    z-index:1;
+
+}
+.left .images #img2{
+    width:20vw;
+    height:30vh;
+    position:fixed;
+    top:20vh;
+    left:15vw;
+    border-radius:10px;
+    z-index:2;
+}
+.left .images #img3{
+    width:13vw;
+    height:35vh;
+    position:fixed;
+    top:40vh;
+    left:22vw;
+    border-radius:10px;
+    z-index:3;
+}
+.left .images #img4{
+    width:12vw;
+    height:25vh;
+    position:fixed;
+    top:55vh;
+    left:34vw;
+    border-radius:100px;
+    z-index:4;
+}
+.left .caption{
+    width:12vw;
+    position:fixed;
+    top:53vh;
+    left:5vw;
+
+}
+.left .caption p{
+    font-size:xxx-large;
+}
+.left .caption p strong {
+    font-size:xxx-large;
+    color:blue;
+}
+.left .logo img{
+    width:11vw;
+    height:16vh;
+    position:fixed;
+}
+.left .images #img5{
+    width:5vw;
+    height:10vh;
+    position:fixed;
+    top:11vh;
+    left:12vw;
+    transform:rotate(-45deg);
+
+}
+.left .images #img6{
+    width:4vw;
+    height:8vh;
+    position:fixed;
+    top:54vh;
+    left:43vw;
+    z-index:5;
+    transform:rotate(30deg);
+}
+.right .box{
+    width:40%;
+    height:70%;
+   /* border:2px solid blue;*/
+    position:fixed;
+    top:25vh;
+    right:7vw;
+}
+.right .box p{
+    font-size:small;
+    font-weight:bold;
+}
+.right .box input[type=text]{
+    width:90%;
+    height:10vh;
+    margin:5px;
+    border-radius:6px;
+    border:2px solid rgba(5,5,5,0.2);
+}
+.right .box input[type=button]{
+    width:90%;
+    height:8vh;
+    border-radius:5px;
+    margin-left:5px;
+    margin-top:10px;
+    background-color:blue;
+    color:white;
+    border:none;
+}

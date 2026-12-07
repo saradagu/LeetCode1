@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <head></head>
+    <body>
+        x=[
+        [10,20,30],
+        [20,40,50],
+        [30,50,60]
+        ]
+        flat=[]
+        for row in x:
+            flat.extend(row)
+            result=[]
+            for num in flat:
+                if flat.count(num)==1:
+                result.append(num)
+            print(result)
+    </body>
+</html>
